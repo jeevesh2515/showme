@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   description:
     "Add a screenshot, say what you want to do, and see exactly where to press.",
   alternates: { canonical: "./" },
+  verification: { google: "SQIV4vyn3fYnAfswVbw4i-kZZN_yJO2v-UCbbqDhYjQ" },
 };
 
 export default function RootLayout({

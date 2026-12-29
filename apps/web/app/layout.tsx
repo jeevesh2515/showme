@@ -15,9 +15,11 @@ const atkinson = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "ShowMe",
+  metadataBase: new URL("https://showme-web-delta.vercel.app"),
+  title: "ShowMe | See where to tap next from a screenshot",
   description:
     "Add a screenshot, say what you want to do, and see exactly where to press.",
+  alternates: { canonical: "./" },
 };
 
 export default function RootLayout({

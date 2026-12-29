@@ -6,6 +6,7 @@ import type { GetGuideResponse } from "../../../lib/api/client";
 // DESIGN.md §4.6: a shared guide is never indexed.
 export const metadata: Metadata = {
   robots: { index: false, follow: false },
+  alternates: { canonical: null },
 };
 export const dynamic = "force-dynamic";
 
